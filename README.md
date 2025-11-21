@@ -1,1 +1,1 @@
-Script to find the sysdevpath of USB devices.
+Script to find the sysdevpath of USB serial devices.
